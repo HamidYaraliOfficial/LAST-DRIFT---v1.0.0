@@ -1,0 +1,46 @@
+import groovy.json.JsonSlurper
+plugins { id 'com.android.application' }
+
+def pkg = new JsonSlurper().parse(file('../../../package.json'))
+def (maj, min, pat) = pkg.version.tokenize('.').collect { it as int }
+// Release keystore: env vars (CI) or ../../../../Keystore/keystore.properties (local). NEVER falls back to the debug key.
+def props = new Properties()
+def kp = file(System.getenv('KEYSTORE_DIR') ? System.getenv('KEYSTORE_DIR') + '/keystore.properties' : '../../../../Keystore/keystore.properties')
+if (kp.exists()) kp.withInputStream { props.load(it) }
+def ksFile = System.getenv('ANDROID_KEYSTORE_FILE') ?: (kp.exists() ? new File(kp.parentFile, props['storeFile']).absolutePath : null)
+def ksPass = System.getenv('ANDROID_KEYSTORE_PASSWORD') ?: props['storePassword']
+def ksAlias = System.getenv('ANDROID_KEY_ALIAS') ?: props['keyAlias']
+def keyPass = System.getenv('ANDROID_KEY_PASSWORD') ?: props['keyPassword']
+
+android {
+    namespace 'com.hamidyarali.lastdrift'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.hamidyarali.lastdrift'
+        minSdk 24
+        targetSdk 34
+        versionName pkg.version
+        versionCode maj * 10000 + min * 100 + pat
+    }
+    signingConfigs {
+        release {
+            if (ksFile && ksPass && ksAlias && keyPass) { storeFile file(ksFile); storePassword ksPass; keyAlias ksAlias; keyPassword keyPass }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            debuggable false
+            signingConfig signingConfigs.release
+        }
+    }
+    sourceSets { main { assets.srcDirs = ['build/generated/www'] } }
+}
+tasks.register('copyWww', Copy) { from '../../../dist/www'; into 'build/generated/www/www' }
+preBuild.dependsOn 'copyWww'
+// Refuse release builds without a real release key (no silent debug fallback)
+tasks.configureEach { t ->
+    if (t.name.startsWith('package') && t.name.contains('Release') || t.name.startsWith('bundle') && t.name.contains('Release')) {
+        t.doFirst { if (!(ksFile && ksPass && ksAlias && keyPass)) throw new GradleException('Release keystore missing: set keystore.properties or ANDROID_KEYSTORE_* env vars.') }
+    }
+}
