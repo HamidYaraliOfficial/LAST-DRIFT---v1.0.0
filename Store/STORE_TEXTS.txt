@@ -1,0 +1,120 @@
+=== CAFE BAZAAR FORM FIELDS / فیلدهای فرم کافه‌بازار ===
+
+نام فارسی برنامه (فقط نام؛ بدون قیمت/امتیاز/ایموجی/نماد):
+آخرین دریانورد
+
+نام انگلیسی برنامه:
+Last Drift
+(اگر می‌خواهید نام کامل‌تر باشد: «Last Drift The Last Sailor» بدون علامت دو نقطه. نام کوتاه امن‌تر است.)
+
+توضیحات کوتاه فارسی (71 نویسه):
+با قایق چوبی در اقیانوس زنده بمان؛ بساز، ماهی بگیر و جزیره‌ها را کشف کن
+
+توضیحات کوتاه انگلیسی (68 chars):
+Survive the ocean on a raft: craft, fish, build and explore islands.
+(حد دقیق طول توضیح کوتاه در بازار را نمی‌دانم؛ هر دو متن حدود 70 نویسه‌اند. اگر فرم خطا داد، کوتاه‌ترش کنید.)
+
+کلمات کلیدی فارسی: بازی بقا، قایق، اقیانوس، ساخت‌وساز، ماهیگیری، جزیره، کوسه، آفلاین، دریانورد، کاوش
+Keywords (EN): survival, raft, ocean, crafting, fishing, island, shark, offline, sailor, exploration
+
+=== توضیحات کامل فارسی ===
+«آخرین دریانورد» یک بازی بقا، ساخت‌وساز و کاوش کاملاً آفلاین برای اندروید است.
+
+بعد از یک حادثهٔ دریایی، روی یک قایق چوبی کوچک وسط اقیانوس بیدار می‌شوید. نه غذایی هست، نه آبی و نه پناهگاهی. فقط دریا و هر چیزی که روی آب شناور است. با قلاب، تخته و پلاستیک و طناب و قراضه را از آب بگیرید، ابزار بسازید، قایق را به یک پایگاه شناور بزرگ تبدیل کنید و راهی برای نجات پیدا کنید.
+
+امکانات بازی:
+- اقیانوس زنده با موج، بارش باران، طوفان و چرخهٔ شب و روز
+- قلاب واقعی: هدف‌گیری کنید، پرتاب کنید و منابع شناور را به قایق بکشید
+- قایق شبکه‌ای قابل گسترش تا ۲۱ در ۲۱ خانه، با پیش‌نمایش سبز و قرمز، تعمیر و بازیافت سازه‌ها
+- ۴۰ دستور ساخت در ۱۰ دسته: ابزار، ماهیگیری، بقا، آشپزی، تجهیزات آب، ساخت‌وساز، ذخیره‌سازی، سلاح، ناوبری و فناوری پیشرفته
+- بقا: سلامتی، گرسنگی، تشنگی و انرژی؛ آب ناسالم و غذای خام خطر مسمومیت دارند
+- جمع‌کنندهٔ باران، تصفیه‌کنندهٔ آب و سامانهٔ خودکار تولید آب
+- منقل و ایستگاه آشپزی، گلدان کاشت، تخت و صندوق‌های ذخیره‌سازی
+- ماهیگیری با چوب ماهیگیری، تور و تجهیزات پیشرفته؛ شش نوع ماهی با ارزش غذایی متفاوت
+- هفت نوع جزیره: گرمسیری، صخره‌ای، جنگلی، منابع کمیاب، متروکه و اسرارآمیز؛ هر جزیره درخت، صخره، صندوق پنهان و جانور دارد
+- کوسهٔ هوشمند که قایق و شناگر را هدف می‌گیرد؛ با نیزه، تور دفاعی و پایهٔ تقویت‌شده از قایق دفاع کنید
+- بادبان، لنگر، سکان، موتور، سوخت و میز ناوبری با نقشه
+- پنل خورشیدی و توربین بادی برای برق؛ رادیو و آنتن برای ارسال سیگنال اضطراری
+- داستان در ۶ فصل با ۳۹ مأموریت، ۳۰ سطح تجربه و آموزش مرحله‌به‌مرحله
+- سه اسلات ذخیره، ذخیرهٔ خودکار و بازیابی ذخیرهٔ آسیب‌دیده
+- فارسی و انگلیسی با پشتیبانی کامل راست‌به‌چپ، و سه سطح کیفیت گرافیک برای گوشی‌های ضعیف
+
+ویژگی‌های مهم:
+- کاملاً آفلاین؛ نیازی به اینترنت ندارد
+- بدون تبلیغ و بدون خرید درون‌برنامه‌ای
+- بدون هیچ مجوز (permission) و بدون جمع‌آوری اطلاعات
+- نیازمند اندروید ۷ یا بالاتر؛ بازی به‌صورت افقی اجرا می‌شود
+
+ساخته‌شده توسط حمید یارعلی.
+
+=== Full description (English) ===
+Last Drift is a fully offline survival, crafting and exploration game for Android.
+
+After a shipwreck you wake up on a tiny wooden raft in the middle of the ocean. No food, no water, no shelter - only the sea and whatever drifts across it. Use your hook to pull planks, plastic, rope and scrap out of the water, craft tools, grow your raft into a floating base and find a way home.
+
+Features:
+- A living ocean with waves, rain, storms and a day/night cycle
+- A real hook mechanic: aim, cast and reel floating resources to your raft
+- A grid-based raft you can expand up to 21 x 21 tiles, with green/red placement preview, repair and salvage
+- 40 recipes in 10 categories: tools, fishing, survival, cooking, water, construction, storage, weapons, navigation and advanced tech
+- Survival: health, hunger, thirst and stamina; dirty water and raw food can make you sick
+- Rain collector, water purifier and an automatic water system
+- Grill and cooking station, planter, bed and storage boxes
+- Fishing with rod, net and advanced gear; six fish types with different food values
+- Seven island types - tropical, rocky, forest, rare-resource, abandoned and mysterious - each with trees, rocks, hidden chests and wildlife
+- A shark with real AI that targets your raft and swimmer; defend with a spear, defensive nets and reinforced foundations
+- Sail, anchor, steering, motor, fuel and a navigation table with a map
+- Solar panel and wind turbine for power; radio and antenna to send a distress signal
+- A six-chapter story with 39 missions, 30 levels and a step-by-step tutorial
+- Three save slots, autosave and corrupted-save recovery
+- Persian and English with full right-to-left support, and three graphics quality levels for low-end phones
+
+Important:
+- Works completely offline - no internet needed
+- No ads and no in-app purchases
+- No permissions and no data collection
+- Requires Android 7.0 or newer; the game runs in landscape
+
+Created by Hamid Yarali.
+
+=== یادداشت برای بررسی‌کنندهٔ بازار
+
+نام بسته: com.hamidyarali.lastdrift
+نسخه: 1.0.0 (versionCode = 10000)
+حداقل اندروید: 7.0 (API 24) | هدف: API 34
+امضا: کلید ریلیز اختصاصی همین برنامه (CN=Hamid Yarali، RSA 4096، اعتبار تا سال 2057). با کلید دیباگ امضا نشده است.
+مجوزها: هیچ. برنامه اینترنت ندارد و فقط از فایل‌های داخل خود APK استفاده می‌کند.
+جمع‌آوری داده: هیچ. تبلیغ و خرید درون‌برنامه‌ای ندارد.
+محتوا: تمام تصاویر، صداها و مراحل اورجینال و با کد تولید شده‌اند. فونت Vazirmatn با مجوز OFL همراه برنامه است.
+ساختار: یک Activity با WebView که محتوای بازی را از assets می‌خواند.
+
+راهنمای تست سریع:
+1) برنامه را باز کنید و «بازی جدید» را بزنید (آموزش به‌صورت خودکار شروع می‌شود).
+2) دکمهٔ «قلاب» را بزنید و روی یک شیء شناور ضربه بزنید تا به قایق برسد.
+3) از دکمهٔ بالا سمت راست «ساخت‌وساز» را باز کنید و یک چکش بسازید.
+4) برای بازگشت، دکمهٔ Back گوشی منوی توقف را باز می‌کند.
+5) در تنظیمات می‌توانید زبان فارسی/انگلیسی و کیفیت گرافیک را تغییر دهید.
+
+=== Note for the store reviewer
+
+Package: com.hamidyarali.lastdrift
+Version: 1.0.0 (versionCode 10000)
+Min Android: 7.0 (API 24) | Target: API 34
+Signing: app-specific release key (CN=Hamid Yarali, RSA 4096, valid until 2057). Not signed with a debug key.
+Permissions: none. The app has no internet access and only reads files bundled inside the APK.
+Data collection: none. No ads, no in-app purchases.
+Content: all art, sound and levels are original and generated in code. The Vazirmatn font (OFL) is bundled.
+Structure: a single Activity hosting a WebView that loads the game from assets.
+
+Quick test:
+1) Open the app and tap New Game (the tutorial starts automatically).
+2) Tap the Hook button, then tap a floating object to reel it in.
+3) Open Crafting (top-right) and craft a hammer.
+4) The Android Back button opens the pause menu.
+5) Language (Persian/English) and graphics quality are in Settings.
+
+=== یادآوری قوانین بازار ===
+- انتشار حداکثر 3 روز کاری پس از هر ارسال طول می‌کشد (پنجشنبه و جمعه کاری نیست).
+- پیام‌های بررسی به ایمیل ثبت‌نام توسعه‌دهنده می‌آید.
+- رده‌بندی سنی را خودتان انتخاب می‌کنید (پیشنهاد: ترس/خشونت بسیار خفیف فانتزی - برخورد با کوسه).
+- حجم APK کمتر از 1 مگابایت است.
