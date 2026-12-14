@@ -1,0 +1,48 @@
+Signing certificate of lastdrift-1.0.0-release.apk
+
+Signer #1:
+
+Certificate #1:
+Owner: CN=Hamid Yarali, OU=Last Drift, O=Hamid Yarali
+Issuer: CN=Hamid Yarali, OU=Last Drift, O=Hamid Yarali
+Serial number: f34bab2b78c85ee7
+Valid from: Thu Dec 10 07:34:02 UTC 2026 until: Sun Jan 21 07:34:02 UTC 2057
+Certificate fingerprints:
+	 SHA1: D4:A7:1A:E7:37:7E:24:B1:70:FF:9C:8F:56:F5:C3:20:DA:0D:EA:0B
+	 SHA256: A3:2E:48:0B:F1:10:92:BD:56:BC:D9:BC:D9:EB:97:B0:EB:B0:A1:F4:0C:1B:E5:6C:F0:F0:9D:55:AA:C8:F7:F5
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 4096-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 0A 4F 9D 7F 7E 51 96 05   89 94 66 F7 03 A9 22 56  .O...Q....f..."V
+0010: 14 E5 FB 29                                        ...)
+]
+]
+
+
+
+Verifier output:
+source:
+	/home/claude/proj/APK
+zipalign location: BUILT_IN 
+	/tmp/uapksigner-14723651302118848337/linux-zipalign-33_0_26894031224671280798.tmp
+
+01. lastdrift-1.0.0-release.apk
+
+	VERIFY
+	file: /home/claude/proj/APK/lastdrift-1.0.0-release.apk (0.83 MiB)
+	checksum: 6e3cf4c215ceb5ea4c33e5b7fed324b6335c276c220c6d2802c2a266ddacb3c5 (sha256)
+	- zipalign verified
+	- signature verified [v2, v3]
+		Subject: CN=Hamid Yarali, OU=Last Drift, O=Hamid Yarali
+		SHA256: a32e480bf11092bd56bcd9bcd9eb97b0ebb0a1f40c1be56cf0f09d55aac8f7f5 / SHA384withRSA
+		Expires: Sun Jan 21 07:34:02 UTC 2057
+
+[Fri Dec 11 06:16:55 UTC 2026][v1.3.0]
+Successfully processed 1 APKs and 0 errors in 0.42 seconds.
+
